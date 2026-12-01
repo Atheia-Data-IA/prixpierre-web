@@ -1,0 +1,4 @@
+header { display: flex; align-items: baseline; gap: 1rem; padding: 1rem 2rem; background: #113454; color: #fbfaf7; }
+header h1 { margin: 0; font-weight: 300; }
+header span { color: #88d0cf; }
+main { padding: 1.5rem 2rem; }
